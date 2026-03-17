@@ -1,0 +1,90 @@
+<html>
+<head>
+<title>PAN Card Application</title>
+</head>
+
+<body bgcolor="Green">
+
+<h2>Name: Prutha N. Gholse</h2>
+<h2>USN: CS25039</h2>
+<h2>Section A</h2>
+
+
+<h1 align="center">PAN Card Application Form</h1>
+
+<form>
+
+<fieldset>
+<legend>Applicant Details</legend>
+
+Title :
+<select>
+<option>Shri</option>
+<option>Smt</option>
+<option>Kumari</option>
+</select>
+
+<br><br>
+
+Last Name :
+<input type="text">
+
+First Name :
+<input type="text">
+
+
+
+Middle Name :
+<input type="text">
+
+<br><br>
+
+Date of Birth :
+<input type="date">
+
+<br><br>
+
+Gender :
+<input type="radio" name="g"> Male
+<input type="radio" name="g"> Female
+
+</fieldset>
+
+<br>
+
+<fieldset>
+<legend>Contact Details</legend>
+
+Mobile Number :
+<input type="text">
+
+Email ID :
+<input type="email">
+
+Address :
+<textarea rows="3" cols="30"></textarea>
+
+</fieldset>
+
+<br>
+
+<fieldset>
+<legend>Documents Submitted</legend>
+
+<input type="checkbox"> Aadhaar Card  
+<br>
+<input type="checkbox"> Passport  
+<br>
+<input type="checkbox"> Voter ID  
+
+</fieldset>
+
+<br>
+
+<input type="submit" value="Submit">
+<input type="reset" value="Clear">
+
+</form>
+
+</body>
+</html>
